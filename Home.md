@@ -5,3 +5,5 @@
 * [FRC-88 SVN repository] (https://code.google.com/p/frc-88/)
 
 [2014 Game Manual] (http://frc-manual.usfirst.org/viewItem/3)
+
+[Programming Resources] (https://github.com/frc-88/TJ-Squared/wiki/Programming-Resources)
