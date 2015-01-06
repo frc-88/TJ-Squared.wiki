@@ -4,7 +4,10 @@
 * [USFIRST] (http://www.usfirst.org/)
 * [FRC-88 SVN repository] (https://code.google.com/p/frc-88/)
 
+[2015 Game Manual] (https://rps01.usfirst.org/frc/manual/2015/FRC2015GameManual.pdf)
 [2015 WPILib Javadoc] (http://first.wpi.edu/FRC/roborio/release/docs/java/)
+[2015 FRC Control System] (https://wpilib.screenstepslive.com/s/4485)
+[C++\Java Porting Guide - 2014 to 2015] (https://wpilib.screenstepslive.com/s/4485/m/13809/l/292213-c-java-porting-guide-2014-to-2015)
 
 ---
 [2014 Game Manual] (http://frc-manual.usfirst.org/viewItem/3)
