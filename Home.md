@@ -8,7 +8,7 @@
 * [2015 WPILib Javadoc] (http://first.wpi.edu/FRC/roborio/release/docs/java/)
 * [2015 FRC Control System] (https://wpilib.screenstepslive.com/s/4485)
 * [C++\Java Porting Guide - 2014 to 2015] (https://wpilib.screenstepslive.com/s/4485/m/13809/l/292213-c-java-porting-guide-2014-to-2015)
-* [Talon SRX Software Reference Manual] http://content.vexrobotics.com/vexpro/pdf/217-8080-Talon-SRX-Software-Reference-Manual-20141226.pdf)
+* [Talon SRX Software Reference Manual] (http://content.vexrobotics.com/vexpro/pdf/217-8080-Talon-SRX-Software-Reference-Manual-20141226.pdf)
 * [Talon SRX User's Guide] (http://content.vexrobotics.com/vexpro/pdf/217-8080-Talon-SRX-Users-Guide-20150102.pdf)
 
 ---
