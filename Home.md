@@ -10,7 +10,7 @@
 * [C++\Java Porting Guide - 2014 to 2015] (https://wpilib.screenstepslive.com/s/4485/m/13809/l/292213-c-java-porting-guide-2014-to-2015)
 * [Talon SRX Software Reference Manual] (http://content.vexrobotics.com/vexpro/pdf/217-8080-Talon-SRX-Software-Reference-Manual-20141226.pdf)
 * [Talon SRX User's Guide] (http://content.vexrobotics.com/vexpro/pdf/217-8080-Talon-SRX-Users-Guide-20150102.pdf)
-
+* [2014 Article on controlling driving direction with gyros] (http://wpilib.screenstepslive.com/s/3120/m/7912/l/85772-gyros-to-control-robot-driving-direction)
 ---
 ## Old resources
 * [FRC-88 SVN repository] (https://code.google.com/p/frc-88/)
