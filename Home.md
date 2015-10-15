@@ -6,6 +6,7 @@
 ## 2016 Resources
 * [2016 Teaser Video] (https://youtu.be/FVLdJdoKK2E)
 * [2016 Beta Testing] (https://wpilib.screenstepslive.com/s/4485/m/23527)
+* [Awesome video of robots rocking] (https://youtu.be/y2eZtZHAkLo)
 
 ---
 ## 2015 Resources
