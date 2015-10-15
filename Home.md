@@ -1,4 +1,5 @@
 # Welcome to the TJ-Squared wiki!
+## https://github.com/frc-88/TJ-Squared/wiki
 * [TJ^2 homepage] (http://www.tj2.org/)
 * [USFIRST] (http://www.usfirst.org/)
 
