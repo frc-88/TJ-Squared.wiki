@@ -3,6 +3,10 @@
 * [USFIRST] (http://www.usfirst.org/)
 
 ---
+## 2016 Resources
+* [2016 Teaser Video] (https://youtu.be/FVLdJdoKK2E)
+
+---
 ## 2015 Resources
 * [2015 Game Manual] (https://rps01.usfirst.org/frc/manual/2015/FRC2015GameManual.pdf)
 * [2015 WPILib Javadoc] (http://first.wpi.edu/FRC/roborio/release/docs/java/)
