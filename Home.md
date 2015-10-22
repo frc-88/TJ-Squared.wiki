@@ -8,6 +8,7 @@
 * [2016 Teaser Video] (https://youtu.be/FVLdJdoKK2E)
 * [2016 Beta Testing] (https://wpilib.screenstepslive.com/s/4485/m/23527)
 * [Awesome video of robots rocking] (https://youtu.be/y2eZtZHAkLo)
+* [WPI Screensteps: Analog Inputs] (http://wpilib.screenstepslive.com/s/4485/m/13809/l/241876-analog-inputs)
 
 ---
 ## 2015 Resources
