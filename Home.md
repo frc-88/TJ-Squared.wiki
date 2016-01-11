@@ -6,6 +6,8 @@
 ---
 ## 2016 Resources
 * [2016 Teaser Video] (https://youtu.be/FVLdJdoKK2E)
+* [2016 Game Animation] (https://youtu.be/VqOKzoHJDjA?list=PLZT9pIgNOV6bD_66hoAdtz0y76zr9c4ok)
+* [FIRST STRONGHOLD\ Game & Season Materials] (http://www.firstinspires.org/resource-library/frc/competition-manual-qa-system)
 * [2016 FRC Control System] (https://wpilib.screenstepslive.com/s/4485)
 * [Awesome video of robots rocking] (https://youtu.be/y2eZtZHAkLo)
 * [WPI Screensteps: Analog Inputs] (http://wpilib.screenstepslive.com/s/4485/m/13809/l/241876-analog-inputs)
