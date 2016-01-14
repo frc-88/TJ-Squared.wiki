@@ -5,6 +5,7 @@
 
 ---
 ## 2016 Resources
+* [2016 Project Plan] (https://trello.com/tj2softwareelectronics)
 * [2016 Game & Season Materials] (http://www.firstinspires.org/resource-library/frc/competition-manual-qa-system)
 * [2016 Game Animation] (https://youtu.be/VqOKzoHJDjA?list=PLZT9pIgNOV6bD_66hoAdtz0y76zr9c4ok)
 * [2016 Teaser Video] (https://youtu.be/FVLdJdoKK2E)
