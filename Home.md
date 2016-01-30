@@ -11,6 +11,7 @@
 * [2016 Teaser Video] (https://youtu.be/FVLdJdoKK2E)
 * [2016 FRC Control System] (https://wpilib.screenstepslive.com/s/4485)
 * [2016 Talon SRX Technical Resources] (http://www.ctr-electronics.com/control-system/talon-srx.html#product_tabs_technical_resources)
+* [Team 254 on Motion Profiling] (https://www.youtube.com/watch?v=8319J1BEHwM)
 * [GRIP] (https://wpilib.screenstepslive.com/s/4485/m/50711)
 * [2016 WPILib Documentation] (http://first.wpi.edu/FRC/roborio/release/docs/java/)
 * [WPI Screensteps: Analog Inputs] (http://wpilib.screenstepslive.com/s/4485/m/13809/l/241876-analog-inputs)
