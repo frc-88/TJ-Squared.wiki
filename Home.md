@@ -16,6 +16,7 @@
 * [2016 WPILib Documentation] (http://first.wpi.edu/FRC/roborio/release/docs/java/)
 * [WPI Screensteps: Analog Inputs] (http://wpilib.screenstepslive.com/s/4485/m/13809/l/241876-analog-inputs)
 * [Awesome video of robots rocking] (https://youtu.be/y2eZtZHAkLo)
+* [Atlas by Boston Dynamics] (http://youtu.be/rVlhMGQgDkY)
 
 ---
 ## 2015 Resources
