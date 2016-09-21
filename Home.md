@@ -5,6 +5,11 @@
 
 ---
 ## 2016 Resources
+* [2016 Teaser Video] (https://www.youtube.com/watch?v=37GBEBLfhWA)
+* [Jetson TX1 Developer Kit] (http://www.nvidia.com/object/jetson-tx1-dev-kit.html)
+* [Zed stereo camera] (https://www.stereolabs.com/)
+
+## 2016 Resources
 * [2016 Project Plan] (https://trello.com/tj2softwareelectronics)
 * [2016 Game & Season Materials] (http://www.firstinspires.org/resource-library/frc/competition-manual-qa-system)
 * [2016 Game Animation] (https://youtu.be/VqOKzoHJDjA?list=PLZT9pIgNOV6bD_66hoAdtz0y76zr9c4ok)
