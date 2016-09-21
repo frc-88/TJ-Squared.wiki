@@ -4,8 +4,8 @@
 * [USFIRST] (http://www.usfirst.org/)
 
 ---
-## 2016 Resources
-* [2016 Teaser Video] (https://www.youtube.com/watch?v=37GBEBLfhWA)
+## 2017 Resources
+* [2017 Teaser Video] (https://www.youtube.com/watch?v=37GBEBLfhWA)
 * [Jetson TX1 Developer Kit] (http://www.nvidia.com/object/jetson-tx1-dev-kit.html)
 * [Zed stereo camera] (https://www.stereolabs.com/)
 
