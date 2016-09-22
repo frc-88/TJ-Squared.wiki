@@ -8,6 +8,8 @@
 * [2017 Teaser Video] (https://www.youtube.com/watch?v=37GBEBLfhWA)
 * [Jetson TX1 Developer Kit] (http://www.nvidia.com/object/jetson-tx1-dev-kit.html)
 * [Zed stereo camera] (https://www.stereolabs.com/)
+* [Jetson Videos] (https://www.youtube.com/playlist?list=PL6gyOJbcE-CF5vovztEzLs2ZnALoNXthE)
+* [Caffe, Deep Learning Framework] (http://caffe.berkeleyvision.org/)
 
 ## 2016 Resources
 * [2016 Project Plan] (https://trello.com/tj2softwareelectronics)
