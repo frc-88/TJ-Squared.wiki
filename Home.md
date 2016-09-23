@@ -6,6 +6,7 @@
 ---
 ## 2017 Resources
 * [2017 Teaser Video] (https://www.youtube.com/watch?v=37GBEBLfhWA)
+* [NVIDIA's FIRST page] (https://developer.nvidia.com/FIRST)
 * [Jetson TX1 Developer Kit] (http://www.nvidia.com/object/jetson-tx1-dev-kit.html)
 * [Zed stereo camera] (https://www.stereolabs.com/)
 * [Jetson Videos] (https://www.youtube.com/playlist?list=PL6gyOJbcE-CF5vovztEzLs2ZnALoNXthE)
