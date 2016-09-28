@@ -6,8 +6,10 @@
 ---
 ## 2017 Resources ##
 * [2017 Teaser Video] (https://www.youtube.com/watch?v=37GBEBLfhWA)
+
 ### Java ###
 * [Oracle's Java Tutorial] (http://docs.oracle.com/javase/tutorial/index.html)
+
 ### Vision Processing ###
 * [NVIDIA's FIRST page] (https://developer.nvidia.com/FIRST)
 * [Jetson TX1 Developer Kit] (http://www.nvidia.com/object/jetson-tx1-dev-kit.html)
