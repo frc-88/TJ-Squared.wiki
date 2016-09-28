@@ -17,6 +17,7 @@
 * [Jetson Videos] (https://www.youtube.com/playlist?list=PL6gyOJbcE-CF5vovztEzLs2ZnALoNXthE)
 * [Caffe, Deep Learning Framework] (http://caffe.berkeleyvision.org/)
 
+---
 ## 2016 Resources ##
 * [2016 Project Plan] (https://trello.com/tj2softwareelectronics)
 * [2016 Game & Season Materials] (http://www.firstinspires.org/resource-library/frc/competition-manual-qa-system)
