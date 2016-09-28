@@ -1,21 +1,21 @@
-# Welcome to the TJ-Squared wiki!
-## https://github.com/frc-88/TJ-Squared/wiki
+# Welcome to the TJ-Squared wiki! #
+## https://github.com/frc-88/TJ-Squared/wiki ##
 * [TJ^2 homepage] (http://www.tj2.org/)
 * [USFIRST] (http://www.usfirst.org/)
 
 ---
-## 2017 Resources
+## 2017 Resources ##
 * [2017 Teaser Video] (https://www.youtube.com/watch?v=37GBEBLfhWA)
-### Java
+### Java ###
 * [Oracle's Java Tutorial] (http://docs.oracle.com/javase/tutorial/index.html)
-### Vision Processing
+### Vision Processing ###
 * [NVIDIA's FIRST page] (https://developer.nvidia.com/FIRST)
 * [Jetson TX1 Developer Kit] (http://www.nvidia.com/object/jetson-tx1-dev-kit.html)
 * [Zed stereo camera] (https://www.stereolabs.com/)
 * [Jetson Videos] (https://www.youtube.com/playlist?list=PL6gyOJbcE-CF5vovztEzLs2ZnALoNXthE)
 * [Caffe, Deep Learning Framework] (http://caffe.berkeleyvision.org/)
 
-## 2016 Resources
+## 2016 Resources ##
 * [2016 Project Plan] (https://trello.com/tj2softwareelectronics)
 * [2016 Game & Season Materials] (http://www.firstinspires.org/resource-library/frc/competition-manual-qa-system)
 * [2016 Game Animation] (https://youtu.be/VqOKzoHJDjA?list=PLZT9pIgNOV6bD_66hoAdtz0y76zr9c4ok)
@@ -30,7 +30,7 @@
 * [Atlas by Boston Dynamics] (http://youtu.be/rVlhMGQgDkY)
 
 ---
-## 2015 Resources
+## 2015 Resources ##
 * [2015 Game Manual] (https://rps01.usfirst.org/frc/manual/2015/FRC2015GameManual.pdf)
 * [2015 WPILib Javadoc] (http://first.wpi.edu/FRC/roborio/release/docs/java/)
 * [2015 FRC Control System] (https://wpilib.screenstepslive.com/s/4485)
@@ -41,7 +41,7 @@
 * [2014 Article on controlling driving direction with gyros] (http://wpilib.screenstepslive.com/s/3120/m/7912/l/85772-gyros-to-control-robot-driving-direction)
 
 ---
-## Old resources
+## Old resources ##
 * [FRC-88 SVN repository] (https://code.google.com/p/frc-88/)
 * [2014 Game Manual] (http://frc-manual.usfirst.org/viewItem/3)
 * [2014 Programming Resources] (https://github.com/frc-88/TJ-Squared/wiki/Programming-Resources)
