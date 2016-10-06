@@ -13,6 +13,8 @@
 ### Vision Processing ###
 * [NVIDIA's FIRST page] (https://developer.nvidia.com/FIRST)
 * [Jetson TX1 Developer Kit] (http://www.nvidia.com/object/jetson-tx1-dev-kit.html)
+* [OpenCV Java Tutorial] (https://opencv-java-tutorials.readthedocs.io/en/latest/)
+* [GRIP] (https://wpilib.screenstepslive.com/s/4485/m/50711)
 * [Zed stereo camera] (https://www.stereolabs.com/)
 * [Jetson Videos] (https://www.youtube.com/playlist?list=PL6gyOJbcE-CF5vovztEzLs2ZnALoNXthE)
 * [Caffe, Deep Learning Framework] (http://caffe.berkeleyvision.org/)
