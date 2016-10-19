@@ -9,6 +9,7 @@
 
 ### Java ###
 * [Oracle's Java Tutorial] (http://docs.oracle.com/javase/tutorial/index.html)
+* [Java Networking] (http://docs.oracle.com/javase/tutorial/networking/index.html)
 
 ### Vision Processing ###
 * [NVIDIA's FIRST page] (https://developer.nvidia.com/FIRST)
