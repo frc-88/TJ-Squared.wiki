@@ -19,6 +19,7 @@
 * [Zed stereo camera] (https://www.stereolabs.com/)
 * [Jetson Videos] (https://www.youtube.com/playlist?list=PL6gyOJbcE-CF5vovztEzLs2ZnALoNXthE)
 * [Caffe, Deep Learning Framework] (http://caffe.berkeleyvision.org/)
+* [Powering the Jetson from Battery] (https://devtalk.nvidia.com/default/topic/914529/battery-for-jetson-tx1/)
 
 ---
 ## 2016 Resources ##
