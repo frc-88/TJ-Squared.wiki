@@ -8,6 +8,7 @@
 * [2017 Teaser Video] (https://www.youtube.com/watch?v=37GBEBLfhWA)
 * [2017 Game Materials] (http://www.firstinspires.org/resource-library/frc/competition-manual-qa-system)
 * [2017 NavX update] (https://www.chiefdelphi.com/forums/showthread.php?threadid=152956)
+* [2017 WPILib changes] (https://wpilib.screenstepslive.com/s/4485/m/13503/l/681378-new-for-2017)
 
 ### Java ###
 * [Oracle's Java Tutorial] (http://docs.oracle.com/javase/tutorial/index.html)
