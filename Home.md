@@ -11,6 +11,7 @@
 * [2017 WPILib changes] (https://wpilib.screenstepslive.com/s/4485/m/13503/l/681378-new-for-2017)
 * [2017 WPILib 3rd Party Libs] (http://wpilib.screenstepslive.com/s/4485/m/13503/l/682619-3rd-party-libraries)
 * [SmartDashboard 2.0] (https://wpilib.screenstepslive.com/s/3120/m/7932/c/63208)
+* [2017 Trello board] (https://trello.com/b/l0JCEL2U/2017-steamworks)
 
 ### Java ###
 * [Oracle's Java Tutorial] (http://docs.oracle.com/javase/tutorial/index.html)
